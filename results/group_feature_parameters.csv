@@ -1,0 +1,4 @@
+Group Number,Group Name,sepal length (cm) (Mean),sepal width (cm) (Mean),petal length (cm) (Mean),petal width (cm) (Mean),sepal length (cm) (Var),sepal width (cm) (Var),petal length (cm) (Var),petal width (cm) (Var),Prior Prob
+0,setosa,4.9947,3.4500,1.4816,0.2474,0.0910,0.1283,0.0226,0.0120,0.3393
+1,versicolor,5.9973,2.7432,4.2649,1.3108,0.2484,0.0835,0.2050,0.0339,0.3304
+2,virginica,6.6649,2.9946,5.6081,2.0486,0.4077,0.1146,0.3153,0.0695,0.3304
